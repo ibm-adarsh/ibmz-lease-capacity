@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29 10:49:20 UTC \u00b7 2026-11-29 16:19:20 IST",
+  "generated_at": "2026-11-30 12:04:21 UTC \u00b7 2026-11-30 17:34:21 IST",
   "duration_meta": {
     "enabled": true,
     "default_hours": 4.0,
@@ -24,7 +24,7 @@
     ],
     "errors": [],
     "matched": 117,
-    "success_samples": 30,
+    "success_samples": 33,
     "workflow_fallback": 22,
     "default_fallback": 3,
     "workflow_medians_hours": {
@@ -39,7 +39,7 @@
     },
     "as_medians_hours": {
       "e2e-agent-ibmz-sno|install": 1.25,
-      "e2e-external-ibmz-agent-libvirt-z-z|install": 3.25,
+      "e2e-external-ibmz-agent-libvirt-z-z|install": 3.0,
       "e2e-external-ibmz-upi-libvirt-z-z|install": 3.0,
       "e2e-ibmz-multi-mgmt-ovn-conformance-hcpmulti-z-zx|install": 4.5,
       "e2e-ibmz-s390x-mgmt-ovn-conformance-virt-z-z|install": 4.0,
@@ -49,7 +49,7 @@
       "ocp-e2e-ovn-remote-libvirt-multi-z-zx|install": 3.0,
       "ocp-e2e-ovn-remote-libvirt-s390x|install": 2.25,
       "ocp-e2e-serial-ovn-remote-libvirt-multi-z-z|install": 3.12,
-      "ocp-e2e-serial-ovn-techpreview-remote-libvirt-multi-z-z|install": 3.25,
+      "ocp-e2e-serial-ovn-techpreview-remote-libvirt-multi-z-z|install": 3.0,
       "ocp-fips-ovn-remote-libvirt-multi-z-z|install": 3.0,
       "ocp-fips-ovn-remote-libvirt-s390x|install": 2.0,
       "ocp-fips-ovn-techpreview-multi-z-z|install": 3.5,
@@ -60,13 +60,13 @@
       "test-e2e-4-22-upstream|install": 1.5
     }
   },
-  "fingerprint": "db98c79e29ce948f19424a06cca204b18970a7d10d7c8d9153368211bb0a6d83",
+  "fingerprint": "bc1dd8bbebbc392720301b571a9a848b026cf95b954b189d1904bf6fb5593b8d",
   "source": {
-    "sha": "abfda87d1bc67e0142dabd66206ef8a3f2a1a1aa",
-    "short_sha": "abfda87d1bc6",
-    "subject": "compute: fix wrong shared HV (#89596)",
-    "committed_at": "2026-11-29T10:38:27Z",
-    "source_url": "https://github.com/openshift/release/commit/abfda87d1bc67e0142dabd66206ef8a3f2a1a1aa"
+    "sha": "ebc5ca63e8e236ddaa4bb82f7f65cd7069ee2cb0",
+    "short_sha": "ebc5ca63e8e2",
+    "subject": "feat(ARO-HCP): publish the image-updater run summary (AROSLSRE-2916) (#89587)",
+    "committed_at": "2026-11-30T11:42:26Z",
+    "source_url": "https://github.com/openshift/release/commit/ebc5ca63e8e236ddaa4bb82f7f65cd7069ee2cb0"
   },
   "workflows": [
     {
@@ -75,7 +75,7 @@
       "profiles": [
         "libvirt-s390x-vpn"
       ],
-      "median_duration_hours": 2.88,
+      "median_duration_hours": 2.75,
       "sippy_matched": 74
     },
     {
@@ -399,6 +399,14 @@
         {
           "day": "Sun",
           "dow": 0,
+          "hour": 13,
+          "demand": 7,
+          "capacity": 10,
+          "spare": 3
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
           "hour": 14,
           "demand": 7,
           "capacity": 10,
@@ -448,14 +456,6 @@
           "day": "Sun",
           "dow": 0,
           "hour": 11,
-          "demand": 6,
-          "capacity": 10,
-          "spare": 4
-        },
-        {
-          "day": "Sun",
-          "dow": 0,
-          "hour": 13,
           "demand": 6,
           "capacity": 10,
           "spare": 4
