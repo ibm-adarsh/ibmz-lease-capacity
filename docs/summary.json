@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01 19:45:43 UTC \u00b7 2026-12-02 01:15:43 IST",
+  "generated_at": "2026-12-03 00:54:03 UTC \u00b7 2026-12-03 06:24:03 IST",
   "duration_meta": {
     "enabled": true,
     "default_hours": 4.0,
@@ -54,7 +54,7 @@
       "ocp-e2e-serial-ovn-techpreview-remote-libvirt-multi-z-z|install": 3.0,
       "ocp-fips-ovn-remote-libvirt-multi-z-z|install": 3.0,
       "ocp-fips-ovn-remote-libvirt-s390x|install": 2.0,
-      "ocp-fips-ovn-techpreview-multi-z-z|install": 3.5,
+      "ocp-fips-ovn-techpreview-multi-z-z|install": 3.25,
       "ocp-fips-ovn-techpreview-remote-libvirt-multi-z-z|install": 3.0,
       "ocp-image-ecosystem-ovn-remote-libvirt-multi-z-z|install": 1.5,
       "ocp-ovn-remote-libvirt-s390x|upgrade": 2.25,
@@ -62,13 +62,13 @@
       "test-e2e-4-22-upstream|install": 1.5
     }
   },
-  "fingerprint": "a44334f4b0b0696dde3a02b53a3d1dab1bf2902a1fafc0cedc65819032e081b9",
+  "fingerprint": "0630c95a4d522153202311eabd677adef3101875e883b16be392fe5f126a5f76",
   "source": {
-    "sha": "171224b9e9f49bded222ae940b0680170ccbe730",
-    "short_sha": "171224b9e9f4",
-    "subject": "rosa-seaplane: omit image push from on-demand e2e (#89719)",
-    "committed_at": "2026-12-01T19:24:43Z",
-    "source_url": "https://github.com/openshift/release/commit/171224b9e9f49bded222ae940b0680170ccbe730"
+    "sha": "fb35ded37491f5042634e2e58872043726d2cff0",
+    "short_sha": "fb35ded37491",
+    "subject": "ci-operator/config/openshift/release/OWNERS: Drop wking (#89803)",
+    "committed_at": "2026-12-02T22:13:22Z",
+    "source_url": "https://github.com/openshift/release/commit/fb35ded37491f5042634e2e58872043726d2cff0"
   },
   "workflows": [
     {
