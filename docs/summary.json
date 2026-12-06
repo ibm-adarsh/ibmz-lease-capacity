@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05 11:02:11 UTC \u00b7 2026-12-05 16:32:11 IST",
+  "generated_at": "2026-12-06 10:43:12 UTC \u00b7 2026-12-06 16:13:12 IST",
   "duration_meta": {
     "enabled": true,
     "default_hours": 4.0,
@@ -24,19 +24,19 @@
     ],
     "errors": [],
     "matched": 121,
-    "success_samples": 38,
+    "success_samples": 39,
     "workflow_fallback": 20,
     "default_fallback": 1,
     "workflow_medians_hours": {
       "hypershift-mce-ibmz-conformance-hcpmulti-kubevirt|install": 4.5,
       "hypershift-mce-ibmz-conformance-s390xmgmt-kubevirt-extinfra|install": 5.0,
       "hypershift-mce-ibmz-conformance-s390xmgmt-kubevirt-oz|install": 4.0,
-      "kueue-operator-libvirt-s390x|install": 2.12,
-      "openshift-e2e-libvirt-heterogeneous-vpn|install": 3.0,
+      "kueue-operator-libvirt-s390x|install": 2.25,
+      "openshift-e2e-libvirt-heterogeneous-vpn|install": 3.25,
       "openshift-e2e-libvirt-upi|install": 3.0,
       "openshift-e2e-libvirt-vpn|install": 2.62,
       "openshift-e2e-libvirt-vpn|upgrade": 2.38,
-      "openshift-e2e-libvirt-vpn-fips|install": 3.0
+      "openshift-e2e-libvirt-vpn-fips|install": 2.75
     },
     "as_medians_hours": {
       "e2e-agent-ibmz-sno|install": 1.25,
@@ -45,31 +45,31 @@
       "e2e-ibmz-multi-mgmt-ovn-conformance-hcpmulti-z-zx|install": 4.5,
       "e2e-ibmz-s390x-mgmt-ovn-conformance-virt-extinfra-z-z|install": 5.0,
       "e2e-ibmz-s390x-mgmt-ovn-conformance-virt-z-z|install": 4.0,
-      "ocp-e2e-ovn-agent-remote-libvirt-multi-z-z|install": 3.25,
-      "ocp-e2e-ovn-remote-libvirt-multi-z-z|install": 2.75,
+      "ocp-e2e-ovn-agent-remote-libvirt-multi-z-z|install": 2.75,
+      "ocp-e2e-ovn-remote-libvirt-multi-z-z|install": 3.0,
       "ocp-e2e-ovn-remote-libvirt-multi-z-za|install": 3.0,
-      "ocp-e2e-ovn-remote-libvirt-multi-z-zx|install": 3.0,
+      "ocp-e2e-ovn-remote-libvirt-multi-z-zx|install": 3.25,
       "ocp-e2e-ovn-remote-libvirt-s390x|install": 2.25,
       "ocp-e2e-serial-ovn-remote-libvirt-multi-z-z|install": 3.12,
       "ocp-e2e-serial-ovn-techpreview-remote-libvirt-multi-z-z|install": 3.0,
       "ocp-fips-ovn-remote-libvirt-multi-z-z|install": 3.0,
       "ocp-fips-ovn-remote-libvirt-s390x|install": 2.0,
       "ocp-fips-ovn-techpreview-multi-z-z|install": 3.25,
-      "ocp-fips-ovn-techpreview-remote-libvirt-multi-z-z|install": 3.0,
+      "ocp-fips-ovn-techpreview-remote-libvirt-multi-z-z|install": 2.75,
       "ocp-image-ecosystem-ovn-remote-libvirt-multi-z-z|install": 1.5,
       "ocp-ovn-remote-libvirt-multi-z-z|upgrade": 2.5,
       "ocp-ovn-remote-libvirt-s390x|upgrade": 2.25,
       "test-e2e-4-22-downstream|install": 2.75,
-      "test-e2e-4-22-upstream|install": 1.5
+      "test-e2e-4-22-upstream|install": 1.62
     }
   },
-  "fingerprint": "8059bb4c42e78d810a8f0c94fba6967472370ff959c4c3612c34c91de87ae8da",
+  "fingerprint": "0e3c1429bec42f6563c8ae306ed1aae311b7df5cd7dcf6aa5e4b9225c02ac520",
   "source": {
-    "sha": "bb3dae5b9a984bbe07216d125b9c713febc07939",
-    "short_sha": "bb3dae5b9a98",
-    "subject": "openshift-logging-catalogsources: support custom art-fbc images per operator (#89896)",
-    "committed_at": "2026-12-05T07:50:55Z",
-    "source_url": "https://github.com/openshift/release/commit/bb3dae5b9a984bbe07216d125b9c713febc07939"
+    "sha": "dea9cfe9329098b2a89b31f4c62586bdb408eade",
+    "short_sha": "dea9cfe93290",
+    "subject": "neuron: update the component images for the weekly jobs (#89967)",
+    "committed_at": "2026-12-06T09:42:36Z",
+    "source_url": "https://github.com/openshift/release/commit/dea9cfe9329098b2a89b31f4c62586bdb408eade"
   },
   "workflows": [
     {
@@ -87,7 +87,7 @@
       "profiles": [
         "libvirt-s390x-vpn"
       ],
-      "median_duration_hours": 3.25,
+      "median_duration_hours": 3.0,
       "sippy_matched": 19
     },
     {
@@ -97,7 +97,7 @@
         "libvirt-s390x-vpn-amd64",
         "libvirt-s390x-vpn-arm64"
       ],
-      "median_duration_hours": 3.25,
+      "median_duration_hours": 3.5,
       "sippy_matched": 13
     },
     {
@@ -106,7 +106,7 @@
       "profiles": [
         "libvirt-s390x-vpn-oz"
       ],
-      "median_duration_hours": 2.38,
+      "median_duration_hours": 2.5,
       "sippy_matched": 4
     },
     {
@@ -225,8 +225,8 @@
           "start_hour": 10,
           "end_dow": 0,
           "end_day": "Sun",
-          "end_hour": 13,
-          "hours": 75,
+          "end_hour": 14,
+          "hours": 76,
           "min_spare": 5
         }
       ],
@@ -314,6 +314,14 @@
         {
           "day": "Sat",
           "dow": 6,
+          "hour": 18,
+          "demand": 0,
+          "capacity": 10,
+          "spare": 10
+        },
+        {
+          "day": "Sat",
+          "dow": 6,
           "hour": 19,
           "demand": 0,
           "capacity": 10,
@@ -339,14 +347,6 @@
           "day": "Sun",
           "dow": 0,
           "hour": 22,
-          "demand": 1,
-          "capacity": 10,
-          "spare": 9
-        },
-        {
-          "day": "Fri",
-          "dow": 5,
-          "hour": 16,
           "demand": 1,
           "capacity": 10,
           "spare": 9
@@ -376,22 +376,6 @@
           "demand": 8,
           "capacity": 10,
           "spare": 2
-        },
-        {
-          "day": "Sun",
-          "dow": 0,
-          "hour": 14,
-          "demand": 7,
-          "capacity": 10,
-          "spare": 3
-        },
-        {
-          "day": "Sun",
-          "dow": 0,
-          "hour": 17,
-          "demand": 7,
-          "capacity": 10,
-          "spare": 3
         },
         {
           "day": "Mon",
@@ -428,7 +412,15 @@
         {
           "day": "Sun",
           "dow": 0,
-          "hour": 13,
+          "hour": 14,
+          "demand": 6,
+          "capacity": 10,
+          "spare": 4
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
+          "hour": 17,
           "demand": 6,
           "capacity": 10,
           "spare": 4
@@ -472,6 +464,14 @@
           "demand": 6,
           "capacity": 10,
           "spare": 4
+        },
+        {
+          "day": "Wed",
+          "dow": 3,
+          "hour": 8,
+          "demand": 6,
+          "capacity": 10,
+          "spare": 4
         }
       ]
     },
@@ -487,7 +487,7 @@
       "low_frequency_job_count": 6,
       "peak_demand": 2,
       "overcommit_hours": 0,
-      "median_duration_hours": 3.25,
+      "median_duration_hours": 3.5,
       "sippy_coverage": 1.0,
       "top_free_blocks": [
         {
@@ -512,14 +512,6 @@
         }
       ],
       "top_free_slots": [
-        {
-          "day": "Sun",
-          "dow": 0,
-          "hour": 4,
-          "demand": 0,
-          "capacity": 2,
-          "spare": 2
-        },
         {
           "day": "Sun",
           "dow": 0,
@@ -631,6 +623,14 @@
           "demand": 0,
           "capacity": 2,
           "spare": 2
+        },
+        {
+          "day": "Mon",
+          "dow": 1,
+          "hour": 4,
+          "demand": 0,
+          "capacity": 2,
+          "spare": 2
         }
       ],
       "top_busy_slots": [
@@ -733,6 +733,14 @@
         {
           "day": "Sun",
           "dow": 0,
+          "hour": 4,
+          "demand": 1,
+          "capacity": 2,
+          "spare": 1
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
           "hour": 5,
           "demand": 1,
           "capacity": 2,
@@ -742,14 +750,6 @@
           "day": "Sun",
           "dow": 0,
           "hour": 6,
-          "demand": 1,
-          "capacity": 2,
-          "spare": 1
-        },
-        {
-          "day": "Sun",
-          "dow": 0,
-          "hour": 7,
           "demand": 1,
           "capacity": 2,
           "spare": 1
@@ -1618,7 +1618,7 @@
       "low_frequency_job_count": 0,
       "peak_demand": 4,
       "overcommit_hours": 0,
-      "median_duration_hours": 2.38,
+      "median_duration_hours": 2.5,
       "sippy_coverage": 1.0,
       "top_free_blocks": [
         {
