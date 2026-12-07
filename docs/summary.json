@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06 10:43:12 UTC \u00b7 2026-12-06 16:13:12 IST",
+  "generated_at": "2026-12-07 11:55:28 UTC \u00b7 2026-12-07 17:25:28 IST",
   "duration_meta": {
     "enabled": true,
     "default_hours": 4.0,
@@ -24,7 +24,7 @@
     ],
     "errors": [],
     "matched": 121,
-    "success_samples": 39,
+    "success_samples": 36,
     "workflow_fallback": 20,
     "default_fallback": 1,
     "workflow_medians_hours": {
@@ -33,25 +33,25 @@
       "hypershift-mce-ibmz-conformance-s390xmgmt-kubevirt-oz|install": 4.0,
       "kueue-operator-libvirt-s390x|install": 2.25,
       "openshift-e2e-libvirt-heterogeneous-vpn|install": 3.25,
-      "openshift-e2e-libvirt-upi|install": 3.0,
+      "openshift-e2e-libvirt-upi|install": 3.25,
       "openshift-e2e-libvirt-vpn|install": 2.62,
       "openshift-e2e-libvirt-vpn|upgrade": 2.38,
       "openshift-e2e-libvirt-vpn-fips|install": 2.75
     },
     "as_medians_hours": {
-      "e2e-agent-ibmz-sno|install": 1.25,
-      "e2e-external-ibmz-agent-libvirt-z-z|install": 3.0,
-      "e2e-external-ibmz-upi-libvirt-z-z|install": 3.0,
+      "e2e-agent-ibmz-sno|install": 1.5,
+      "e2e-external-ibmz-agent-libvirt-z-z|install": 3.12,
+      "e2e-external-ibmz-upi-libvirt-z-z|install": 3.25,
       "e2e-ibmz-multi-mgmt-ovn-conformance-hcpmulti-z-zx|install": 4.5,
       "e2e-ibmz-s390x-mgmt-ovn-conformance-virt-extinfra-z-z|install": 5.0,
       "e2e-ibmz-s390x-mgmt-ovn-conformance-virt-z-z|install": 4.0,
-      "ocp-e2e-ovn-agent-remote-libvirt-multi-z-z|install": 2.75,
+      "ocp-e2e-ovn-agent-remote-libvirt-multi-z-z|install": 3.25,
       "ocp-e2e-ovn-remote-libvirt-multi-z-z|install": 3.0,
       "ocp-e2e-ovn-remote-libvirt-multi-z-za|install": 3.0,
       "ocp-e2e-ovn-remote-libvirt-multi-z-zx|install": 3.25,
       "ocp-e2e-ovn-remote-libvirt-s390x|install": 2.25,
       "ocp-e2e-serial-ovn-remote-libvirt-multi-z-z|install": 3.12,
-      "ocp-e2e-serial-ovn-techpreview-remote-libvirt-multi-z-z|install": 3.0,
+      "ocp-e2e-serial-ovn-techpreview-remote-libvirt-multi-z-z|install": 4.0,
       "ocp-fips-ovn-remote-libvirt-multi-z-z|install": 3.0,
       "ocp-fips-ovn-remote-libvirt-s390x|install": 2.0,
       "ocp-fips-ovn-techpreview-multi-z-z|install": 3.25,
@@ -63,13 +63,13 @@
       "test-e2e-4-22-upstream|install": 1.62
     }
   },
-  "fingerprint": "0e3c1429bec42f6563c8ae306ed1aae311b7df5cd7dcf6aa5e4b9225c02ac520",
+  "fingerprint": "6c0dc4243d300f1a516d625937b79d3043ff61b2f68b510b2c1472baf3edb58a",
   "source": {
-    "sha": "dea9cfe9329098b2a89b31f4c62586bdb408eade",
-    "short_sha": "dea9cfe93290",
-    "subject": "neuron: update the component images for the weekly jobs (#89967)",
-    "committed_at": "2026-12-06T09:42:36Z",
-    "source_url": "https://github.com/openshift/release/commit/dea9cfe9329098b2a89b31f4c62586bdb408eade"
+    "sha": "61a5ae0ab41fe9916a43badf7bd1c0944236ab1f",
+    "short_sha": "61a5ae0ab41f",
+    "subject": "[release-1.37] Initialize Serverless Operator CI config (#89981)",
+    "committed_at": "2026-12-07T11:52:21Z",
+    "source_url": "https://github.com/openshift/release/commit/61a5ae0ab41fe9916a43badf7bd1c0944236ab1f"
   },
   "workflows": [
     {
@@ -142,7 +142,7 @@
       "profiles": [
         "libvirt-s390x-vpn"
       ],
-      "median_duration_hours": 3.25,
+      "median_duration_hours": 3.5,
       "sippy_matched": 2
     },
     {
@@ -225,20 +225,12 @@
           "start_hour": 10,
           "end_dow": 0,
           "end_day": "Sun",
-          "end_hour": 14,
-          "hours": 76,
+          "end_hour": 13,
+          "hours": 75,
           "min_spare": 5
         }
       ],
       "top_free_slots": [
-        {
-          "day": "Sun",
-          "dow": 0,
-          "hour": 19,
-          "demand": 0,
-          "capacity": 10,
-          "spare": 10
-        },
         {
           "day": "Sun",
           "dow": 0,
@@ -346,6 +338,14 @@
         {
           "day": "Sun",
           "dow": 0,
+          "hour": 19,
+          "demand": 1,
+          "capacity": 10,
+          "spare": 9
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
           "hour": 22,
           "demand": 1,
           "capacity": 10,
@@ -365,9 +365,9 @@
           "day": "Sun",
           "dow": 0,
           "hour": 16,
-          "demand": 8,
+          "demand": 9,
           "capacity": 10,
-          "spare": 2
+          "spare": 1
         },
         {
           "day": "Tue",
@@ -376,6 +376,22 @@
           "demand": 8,
           "capacity": 10,
           "spare": 2
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
+          "hour": 14,
+          "demand": 7,
+          "capacity": 10,
+          "spare": 3
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
+          "hour": 17,
+          "demand": 7,
+          "capacity": 10,
+          "spare": 3
         },
         {
           "day": "Mon",
@@ -412,15 +428,7 @@
         {
           "day": "Sun",
           "dow": 0,
-          "hour": 14,
-          "demand": 6,
-          "capacity": 10,
-          "spare": 4
-        },
-        {
-          "day": "Sun",
-          "dow": 0,
-          "hour": 17,
+          "hour": 13,
           "demand": 6,
           "capacity": 10,
           "spare": 4
@@ -461,14 +469,6 @@
           "day": "Wed",
           "dow": 3,
           "hour": 7,
-          "demand": 6,
-          "capacity": 10,
-          "spare": 4
-        },
-        {
-          "day": "Wed",
-          "dow": 3,
-          "hour": 8,
           "demand": 6,
           "capacity": 10,
           "spare": 4
