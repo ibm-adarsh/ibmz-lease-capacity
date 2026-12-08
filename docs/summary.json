@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07 11:55:28 UTC \u00b7 2026-12-07 17:25:28 IST",
+  "generated_at": "2026-12-08 13:34:33 UTC \u00b7 2026-12-08 19:04:33 IST",
   "duration_meta": {
     "enabled": true,
     "default_hours": 4.0,
@@ -32,7 +32,7 @@
       "hypershift-mce-ibmz-conformance-s390xmgmt-kubevirt-extinfra|install": 5.0,
       "hypershift-mce-ibmz-conformance-s390xmgmt-kubevirt-oz|install": 4.0,
       "kueue-operator-libvirt-s390x|install": 2.25,
-      "openshift-e2e-libvirt-heterogeneous-vpn|install": 3.25,
+      "openshift-e2e-libvirt-heterogeneous-vpn|install": 3.0,
       "openshift-e2e-libvirt-upi|install": 3.25,
       "openshift-e2e-libvirt-vpn|install": 2.62,
       "openshift-e2e-libvirt-vpn|upgrade": 2.38,
@@ -63,13 +63,13 @@
       "test-e2e-4-22-upstream|install": 1.62
     }
   },
-  "fingerprint": "6c0dc4243d300f1a516d625937b79d3043ff61b2f68b510b2c1472baf3edb58a",
+  "fingerprint": "a9795ba0401299fec0363b4681c411859030db3e9c7919e7c9118cc59d9fd42e",
   "source": {
-    "sha": "61a5ae0ab41fe9916a43badf7bd1c0944236ab1f",
-    "short_sha": "61a5ae0ab41f",
-    "subject": "[release-1.37] Initialize Serverless Operator CI config (#89981)",
-    "committed_at": "2026-12-07T11:52:21Z",
-    "source_url": "https://github.com/openshift/release/commit/61a5ae0ab41fe9916a43badf7bd1c0944236ab1f"
+    "sha": "0edd1f77f7db9ee40c0a7e9253eae5bd04ad32bd",
+    "short_sha": "0edd1f77f7db",
+    "subject": "prow: use the upstream Tide image in app.ci (#90081)",
+    "committed_at": "2026-12-08T13:11:05Z",
+    "source_url": "https://github.com/openshift/release/commit/0edd1f77f7db9ee40c0a7e9253eae5bd04ad32bd"
   },
   "workflows": [
     {
@@ -97,7 +97,7 @@
         "libvirt-s390x-vpn-amd64",
         "libvirt-s390x-vpn-arm64"
       ],
-      "median_duration_hours": 3.5,
+      "median_duration_hours": 3.25,
       "sippy_matched": 13
     },
     {
