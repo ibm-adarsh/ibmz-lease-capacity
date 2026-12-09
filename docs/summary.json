@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 13:34:33 UTC \u00b7 2026-12-08 19:04:33 IST",
+  "generated_at": "2026-12-09 15:17:18 UTC \u00b7 2026-12-09 20:47:18 IST",
   "duration_meta": {
     "enabled": true,
     "default_hours": 4.0,
@@ -24,7 +24,7 @@
     ],
     "errors": [],
     "matched": 121,
-    "success_samples": 36,
+    "success_samples": 37,
     "workflow_fallback": 20,
     "default_fallback": 1,
     "workflow_medians_hours": {
@@ -52,7 +52,7 @@
       "ocp-e2e-ovn-remote-libvirt-s390x|install": 2.25,
       "ocp-e2e-serial-ovn-remote-libvirt-multi-z-z|install": 3.12,
       "ocp-e2e-serial-ovn-techpreview-remote-libvirt-multi-z-z|install": 4.0,
-      "ocp-fips-ovn-remote-libvirt-multi-z-z|install": 3.0,
+      "ocp-fips-ovn-remote-libvirt-multi-z-z|install": 3.12,
       "ocp-fips-ovn-remote-libvirt-s390x|install": 2.0,
       "ocp-fips-ovn-techpreview-multi-z-z|install": 3.25,
       "ocp-fips-ovn-techpreview-remote-libvirt-multi-z-z|install": 2.75,
@@ -63,13 +63,13 @@
       "test-e2e-4-22-upstream|install": 1.62
     }
   },
-  "fingerprint": "a9795ba0401299fec0363b4681c411859030db3e9c7919e7c9118cc59d9fd42e",
+  "fingerprint": "c280646e342617546d8c223407590320108afdf10815bfc56cf861f3be2d6d87",
   "source": {
-    "sha": "0edd1f77f7db9ee40c0a7e9253eae5bd04ad32bd",
-    "short_sha": "0edd1f77f7db",
-    "subject": "prow: use the upstream Tide image in app.ci (#90081)",
-    "committed_at": "2026-12-08T13:11:05Z",
-    "source_url": "https://github.com/openshift/release/commit/0edd1f77f7db9ee40c0a7e9253eae5bd04ad32bd"
+    "sha": "01bebe284391ad14a1ff768325017c127dcc3bbc",
+    "short_sha": "01bebe284391",
+    "subject": "chore: add grc tide queries for release-5.0 (#90119)",
+    "committed_at": "2026-12-09T14:51:21Z",
+    "source_url": "https://github.com/openshift/release/commit/01bebe284391ad14a1ff768325017c127dcc3bbc"
   },
   "workflows": [
     {
