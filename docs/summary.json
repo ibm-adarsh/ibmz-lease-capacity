@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09 15:17:18 UTC \u00b7 2026-12-09 20:47:18 IST",
+  "generated_at": "2026-12-10 17:08:47 UTC \u00b7 2026-12-10 22:38:47 IST",
   "duration_meta": {
     "enabled": true,
     "default_hours": 4.0,
@@ -24,7 +24,7 @@
     ],
     "errors": [],
     "matched": 121,
-    "success_samples": 37,
+    "success_samples": 39,
     "workflow_fallback": 20,
     "default_fallback": 1,
     "workflow_medians_hours": {
@@ -63,13 +63,13 @@
       "test-e2e-4-22-upstream|install": 1.62
     }
   },
-  "fingerprint": "c280646e342617546d8c223407590320108afdf10815bfc56cf861f3be2d6d87",
+  "fingerprint": "f54ae618362bde1dd0467b5a21a405e1499695e34c0dd8e4ed38a4a029c9d850",
   "source": {
-    "sha": "01bebe284391ad14a1ff768325017c127dcc3bbc",
-    "short_sha": "01bebe284391",
-    "subject": "chore: add grc tide queries for release-5.0 (#90119)",
-    "committed_at": "2026-12-09T14:51:21Z",
-    "source_url": "https://github.com/openshift/release/commit/01bebe284391ad14a1ff768325017c127dcc3bbc"
+    "sha": "aab3ae368b261fc5edb326e42b53fe2ecea7c2e7",
+    "short_sha": "aab3ae368b26",
+    "subject": "ci-operator: Move ACM to production configuration (#90177)",
+    "committed_at": "2026-12-10T16:59:40Z",
+    "source_url": "https://github.com/openshift/release/commit/aab3ae368b261fc5edb326e42b53fe2ecea7c2e7"
   },
   "workflows": [
     {
