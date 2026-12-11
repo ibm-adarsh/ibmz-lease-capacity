@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10 17:08:47 UTC \u00b7 2026-12-10 22:38:47 IST",
+  "generated_at": "2026-12-11 18:32:56 UTC \u00b7 2026-12-12 00:02:56 IST",
   "duration_meta": {
     "enabled": true,
     "default_hours": 4.0,
@@ -23,19 +23,19 @@
       "5.2"
     ],
     "errors": [],
-    "matched": 121,
-    "success_samples": 39,
-    "workflow_fallback": 20,
+    "matched": 120,
+    "success_samples": 37,
+    "workflow_fallback": 21,
     "default_fallback": 1,
     "workflow_medians_hours": {
       "hypershift-mce-ibmz-conformance-hcpmulti-kubevirt|install": 4.5,
       "hypershift-mce-ibmz-conformance-s390xmgmt-kubevirt-extinfra|install": 5.0,
       "hypershift-mce-ibmz-conformance-s390xmgmt-kubevirt-oz|install": 4.0,
-      "kueue-operator-libvirt-s390x|install": 2.25,
+      "kueue-operator-libvirt-s390x|install": 2.12,
       "openshift-e2e-libvirt-heterogeneous-vpn|install": 3.0,
       "openshift-e2e-libvirt-upi|install": 3.25,
       "openshift-e2e-libvirt-vpn|install": 2.62,
-      "openshift-e2e-libvirt-vpn|upgrade": 2.38,
+      "openshift-e2e-libvirt-vpn|upgrade": 2.5,
       "openshift-e2e-libvirt-vpn-fips|install": 2.75
     },
     "as_medians_hours": {
@@ -49,7 +49,7 @@
       "ocp-e2e-ovn-remote-libvirt-multi-z-z|install": 3.0,
       "ocp-e2e-ovn-remote-libvirt-multi-z-za|install": 3.0,
       "ocp-e2e-ovn-remote-libvirt-multi-z-zx|install": 3.25,
-      "ocp-e2e-ovn-remote-libvirt-s390x|install": 2.25,
+      "ocp-e2e-ovn-remote-libvirt-s390x|install": 2.5,
       "ocp-e2e-serial-ovn-remote-libvirt-multi-z-z|install": 3.12,
       "ocp-e2e-serial-ovn-techpreview-remote-libvirt-multi-z-z|install": 4.0,
       "ocp-fips-ovn-remote-libvirt-multi-z-z|install": 3.12,
@@ -59,17 +59,17 @@
       "ocp-image-ecosystem-ovn-remote-libvirt-multi-z-z|install": 1.5,
       "ocp-ovn-remote-libvirt-multi-z-z|upgrade": 2.5,
       "ocp-ovn-remote-libvirt-s390x|upgrade": 2.25,
-      "test-e2e-4-22-downstream|install": 2.75,
+      "test-e2e-4-22-downstream|install": 2.62,
       "test-e2e-4-22-upstream|install": 1.62
     }
   },
-  "fingerprint": "f54ae618362bde1dd0467b5a21a405e1499695e34c0dd8e4ed38a4a029c9d850",
+  "fingerprint": "dd360763e1f55f9a6f9c442ba78d7565fea5758e31e07a1ccfed728fc9f3cf5b",
   "source": {
-    "sha": "aab3ae368b261fc5edb326e42b53fe2ecea7c2e7",
-    "short_sha": "aab3ae368b26",
-    "subject": "ci-operator: Move ACM to production configuration (#90177)",
-    "committed_at": "2026-12-10T16:59:40Z",
-    "source_url": "https://github.com/openshift/release/commit/aab3ae368b261fc5edb326e42b53fe2ecea7c2e7"
+    "sha": "f97ca9f5d0e00c0e9008e425c9e93895f945e280",
+    "short_sha": "f97ca9f5d0e0",
+    "subject": "Merge pull request #90354 from deepsm007/DPTP-4267-post-cutover-reconcile",
+    "committed_at": "2026-12-11T18:48:18+01:00",
+    "source_url": "https://github.com/openshift/release/commit/f97ca9f5d0e00c0e9008e425c9e93895f945e280"
   },
   "workflows": [
     {
@@ -79,7 +79,7 @@
         "libvirt-s390x-vpn"
       ],
       "median_duration_hours": 2.75,
-      "sippy_matched": 76
+      "sippy_matched": 75
     },
     {
       "workflow": "openshift-e2e-libvirt-vpn-fips",
@@ -106,7 +106,7 @@
       "profiles": [
         "libvirt-s390x-vpn-oz"
       ],
-      "median_duration_hours": 2.5,
+      "median_duration_hours": 2.38,
       "sippy_matched": 4
     },
     {
@@ -177,7 +177,7 @@
       "peak_demand": 9,
       "overcommit_hours": 0,
       "median_duration_hours": 3.0,
-      "sippy_coverage": 0.8220338983050848,
+      "sippy_coverage": 0.8135593220338984,
       "top_free_blocks": [
         {
           "day": "Sun",
@@ -1618,7 +1618,7 @@
       "low_frequency_job_count": 0,
       "peak_demand": 4,
       "overcommit_hours": 0,
-      "median_duration_hours": 2.5,
+      "median_duration_hours": 2.38,
       "sippy_coverage": 1.0,
       "top_free_blocks": [
         {
