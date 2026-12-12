@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 18:32:56 UTC \u00b7 2026-12-12 00:02:56 IST",
+  "generated_at": "2026-12-12 17:11:25 UTC \u00b7 2026-12-12 22:41:25 IST",
   "duration_meta": {
     "enabled": true,
     "default_hours": 4.0,
@@ -24,7 +24,7 @@
     ],
     "errors": [],
     "matched": 120,
-    "success_samples": 37,
+    "success_samples": 35,
     "workflow_fallback": 21,
     "default_fallback": 1,
     "workflow_medians_hours": {
@@ -34,9 +34,9 @@
       "kueue-operator-libvirt-s390x|install": 2.12,
       "openshift-e2e-libvirt-heterogeneous-vpn|install": 3.0,
       "openshift-e2e-libvirt-upi|install": 3.25,
-      "openshift-e2e-libvirt-vpn|install": 2.62,
+      "openshift-e2e-libvirt-vpn|install": 2.75,
       "openshift-e2e-libvirt-vpn|upgrade": 2.5,
-      "openshift-e2e-libvirt-vpn-fips|install": 2.75
+      "openshift-e2e-libvirt-vpn-fips|install": 3.0
     },
     "as_medians_hours": {
       "e2e-agent-ibmz-sno|install": 1.5,
@@ -46,30 +46,30 @@
       "e2e-ibmz-s390x-mgmt-ovn-conformance-virt-extinfra-z-z|install": 5.0,
       "e2e-ibmz-s390x-mgmt-ovn-conformance-virt-z-z|install": 4.0,
       "ocp-e2e-ovn-agent-remote-libvirt-multi-z-z|install": 3.25,
-      "ocp-e2e-ovn-remote-libvirt-multi-z-z|install": 3.0,
+      "ocp-e2e-ovn-remote-libvirt-multi-z-z|install": 2.88,
       "ocp-e2e-ovn-remote-libvirt-multi-z-za|install": 3.0,
       "ocp-e2e-ovn-remote-libvirt-multi-z-zx|install": 3.25,
       "ocp-e2e-ovn-remote-libvirt-s390x|install": 2.5,
       "ocp-e2e-serial-ovn-remote-libvirt-multi-z-z|install": 3.12,
       "ocp-e2e-serial-ovn-techpreview-remote-libvirt-multi-z-z|install": 4.0,
-      "ocp-fips-ovn-remote-libvirt-multi-z-z|install": 3.12,
+      "ocp-fips-ovn-remote-libvirt-multi-z-z|install": 3.0,
       "ocp-fips-ovn-remote-libvirt-s390x|install": 2.0,
       "ocp-fips-ovn-techpreview-multi-z-z|install": 3.25,
-      "ocp-fips-ovn-techpreview-remote-libvirt-multi-z-z|install": 2.75,
+      "ocp-fips-ovn-techpreview-remote-libvirt-multi-z-z|install": 3.0,
       "ocp-image-ecosystem-ovn-remote-libvirt-multi-z-z|install": 1.5,
       "ocp-ovn-remote-libvirt-multi-z-z|upgrade": 2.5,
       "ocp-ovn-remote-libvirt-s390x|upgrade": 2.25,
-      "test-e2e-4-22-downstream|install": 2.62,
+      "test-e2e-4-22-downstream|install": 2.5,
       "test-e2e-4-22-upstream|install": 1.62
     }
   },
-  "fingerprint": "dd360763e1f55f9a6f9c442ba78d7565fea5758e31e07a1ccfed728fc9f3cf5b",
+  "fingerprint": "6056e869fb3326f52cf18765701a7a166510ef68c3fa7cfe959d38610f02af7f",
   "source": {
-    "sha": "f97ca9f5d0e00c0e9008e425c9e93895f945e280",
-    "short_sha": "f97ca9f5d0e0",
-    "subject": "Merge pull request #90354 from deepsm007/DPTP-4267-post-cutover-reconcile",
-    "committed_at": "2026-12-11T18:48:18+01:00",
-    "source_url": "https://github.com/openshift/release/commit/f97ca9f5d0e00c0e9008e425c9e93895f945e280"
+    "sha": "de47c2f4f965aeca947f02178efc1e3c5594f902",
+    "short_sha": "de47c2f4f965",
+    "subject": "openshift/functions{,-operator}: consolidate e2e jobs, make e2e required (#90322)",
+    "committed_at": "2026-12-12T09:20:05Z",
+    "source_url": "https://github.com/openshift/release/commit/de47c2f4f965aeca947f02178efc1e3c5594f902"
   },
   "workflows": [
     {
@@ -87,7 +87,7 @@
       "profiles": [
         "libvirt-s390x-vpn"
       ],
-      "median_duration_hours": 3.0,
+      "median_duration_hours": 3.25,
       "sippy_matched": 19
     },
     {
@@ -223,10 +223,20 @@
           "day": "Thu",
           "dow": 4,
           "start_hour": 10,
+          "end_dow": 6,
+          "end_day": "Sat",
+          "end_hour": 5,
+          "hours": 43,
+          "min_spare": 5
+        },
+        {
+          "day": "Sat",
+          "dow": 6,
+          "start_hour": 6,
           "end_dow": 0,
           "end_day": "Sun",
           "end_hour": 13,
-          "hours": 75,
+          "hours": 31,
           "min_spare": 5
         }
       ],
@@ -306,14 +316,6 @@
         {
           "day": "Sat",
           "dow": 6,
-          "hour": 18,
-          "demand": 0,
-          "capacity": 10,
-          "spare": 10
-        },
-        {
-          "day": "Sat",
-          "dow": 6,
           "hour": 19,
           "demand": 0,
           "capacity": 10,
@@ -347,6 +349,14 @@
           "day": "Sun",
           "dow": 0,
           "hour": 22,
+          "demand": 1,
+          "capacity": 10,
+          "spare": 9
+        },
+        {
+          "day": "Fri",
+          "dow": 5,
+          "hour": 16,
           "demand": 1,
           "capacity": 10,
           "spare": 9
