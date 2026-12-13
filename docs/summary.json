@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12 17:11:25 UTC \u00b7 2026-12-12 22:41:25 IST",
+  "generated_at": "2026-12-13 16:28:00 UTC \u00b7 2026-12-13 21:58:00 IST",
   "duration_meta": {
     "enabled": true,
     "default_hours": 4.0,
@@ -24,7 +24,7 @@
     ],
     "errors": [],
     "matched": 120,
-    "success_samples": 35,
+    "success_samples": 43,
     "workflow_fallback": 21,
     "default_fallback": 1,
     "workflow_medians_hours": {
@@ -33,15 +33,15 @@
       "hypershift-mce-ibmz-conformance-s390xmgmt-kubevirt-oz|install": 4.0,
       "kueue-operator-libvirt-s390x|install": 2.12,
       "openshift-e2e-libvirt-heterogeneous-vpn|install": 3.0,
-      "openshift-e2e-libvirt-upi|install": 3.25,
+      "openshift-e2e-libvirt-upi|install": 3.0,
       "openshift-e2e-libvirt-vpn|install": 2.75,
       "openshift-e2e-libvirt-vpn|upgrade": 2.5,
       "openshift-e2e-libvirt-vpn-fips|install": 3.0
     },
     "as_medians_hours": {
-      "e2e-agent-ibmz-sno|install": 1.5,
+      "e2e-agent-ibmz-sno|install": 1.25,
       "e2e-external-ibmz-agent-libvirt-z-z|install": 3.12,
-      "e2e-external-ibmz-upi-libvirt-z-z|install": 3.25,
+      "e2e-external-ibmz-upi-libvirt-z-z|install": 3.0,
       "e2e-ibmz-multi-mgmt-ovn-conformance-hcpmulti-z-zx|install": 4.5,
       "e2e-ibmz-s390x-mgmt-ovn-conformance-virt-extinfra-z-z|install": 5.0,
       "e2e-ibmz-s390x-mgmt-ovn-conformance-virt-z-z|install": 4.0,
@@ -50,7 +50,7 @@
       "ocp-e2e-ovn-remote-libvirt-multi-z-za|install": 3.0,
       "ocp-e2e-ovn-remote-libvirt-multi-z-zx|install": 3.25,
       "ocp-e2e-ovn-remote-libvirt-s390x|install": 2.5,
-      "ocp-e2e-serial-ovn-remote-libvirt-multi-z-z|install": 3.12,
+      "ocp-e2e-serial-ovn-remote-libvirt-multi-z-z|install": 3.25,
       "ocp-e2e-serial-ovn-techpreview-remote-libvirt-multi-z-z|install": 4.0,
       "ocp-fips-ovn-remote-libvirt-multi-z-z|install": 3.0,
       "ocp-fips-ovn-remote-libvirt-s390x|install": 2.0,
@@ -63,13 +63,13 @@
       "test-e2e-4-22-upstream|install": 1.62
     }
   },
-  "fingerprint": "6056e869fb3326f52cf18765701a7a166510ef68c3fa7cfe959d38610f02af7f",
+  "fingerprint": "aabd8513523d8ec14586a12cb31e831d7a634774033969b455b8478191c2ac74",
   "source": {
-    "sha": "de47c2f4f965aeca947f02178efc1e3c5594f902",
-    "short_sha": "de47c2f4f965",
-    "subject": "openshift/functions{,-operator}: consolidate e2e jobs, make e2e required (#90322)",
-    "committed_at": "2026-12-12T09:20:05Z",
-    "source_url": "https://github.com/openshift/release/commit/de47c2f4f965aeca947f02178efc1e3c5594f902"
+    "sha": "722cb01185e9329d6da232b16a39451a33ac34f0",
+    "short_sha": "722cb01185e9",
+    "subject": "Use squash merge for rh-ecosystem-edge/nvidia-ci (#90399)",
+    "committed_at": "2026-12-13T15:57:15Z",
+    "source_url": "https://github.com/openshift/release/commit/722cb01185e9329d6da232b16a39451a33ac34f0"
   },
   "workflows": [
     {
@@ -142,7 +142,7 @@
       "profiles": [
         "libvirt-s390x-vpn"
       ],
-      "median_duration_hours": 3.5,
+      "median_duration_hours": 3.25,
       "sippy_matched": 2
     },
     {
