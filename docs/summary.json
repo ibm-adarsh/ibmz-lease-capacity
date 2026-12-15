@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 17:52:22 UTC \u00b7 2026-12-14 23:22:22 IST",
+  "generated_at": "2026-12-15 21:59:47 UTC \u00b7 2026-12-16 03:29:47 IST",
   "duration_meta": {
     "enabled": true,
     "default_hours": 4.0,
@@ -23,20 +23,20 @@
       "5.2"
     ],
     "errors": [],
-    "matched": 124,
-    "success_samples": 41,
-    "workflow_fallback": 17,
+    "matched": 126,
+    "success_samples": 40,
+    "workflow_fallback": 15,
     "default_fallback": 1,
     "workflow_medians_hours": {
       "hypershift-mce-ibmz-conformance-hcpmulti-kubevirt|install": 4.5,
       "hypershift-mce-ibmz-conformance-s390xmgmt-kubevirt-extinfra|install": 5.0,
       "hypershift-mce-ibmz-conformance-s390xmgmt-kubevirt-oz|install": 4.0,
-      "kueue-operator-libvirt-s390x|install": 2.0,
+      "kueue-operator-libvirt-s390x|install": 1.88,
       "openshift-e2e-libvirt-heterogeneous-vpn|install": 3.0,
       "openshift-e2e-libvirt-upi|install": 3.38,
       "openshift-e2e-libvirt-vpn|install": 2.75,
-      "openshift-e2e-libvirt-vpn|upgrade": 2.25,
-      "openshift-e2e-libvirt-vpn-fips|install": 2.75
+      "openshift-e2e-libvirt-vpn|upgrade": 2.5,
+      "openshift-e2e-libvirt-vpn-fips|install": 3.0
     },
     "as_medians_hours": {
       "e2e-agent-ibmz-sno|install": 1.25,
@@ -50,26 +50,26 @@
       "ocp-e2e-ovn-remote-libvirt-multi-z-za|install": 3.0,
       "ocp-e2e-ovn-remote-libvirt-multi-z-zx|install": 3.25,
       "ocp-e2e-ovn-remote-libvirt-s390x|install": 2.5,
-      "ocp-e2e-serial-ovn-remote-libvirt-multi-z-z|install": 3.25,
+      "ocp-e2e-serial-ovn-remote-libvirt-multi-z-z|install": 3.5,
       "ocp-e2e-serial-ovn-techpreview-remote-libvirt-multi-z-z|install": 4.0,
-      "ocp-fips-ovn-remote-libvirt-multi-z-z|install": 2.88,
+      "ocp-fips-ovn-remote-libvirt-multi-z-z|install": 3.0,
       "ocp-fips-ovn-remote-libvirt-s390x|install": 2.0,
       "ocp-fips-ovn-techpreview-multi-z-z|install": 3.25,
       "ocp-fips-ovn-techpreview-remote-libvirt-multi-z-z|install": 3.0,
       "ocp-image-ecosystem-ovn-remote-libvirt-multi-z-z|install": 1.5,
-      "ocp-ovn-remote-libvirt-multi-z-z|upgrade": 2.38,
+      "ocp-ovn-remote-libvirt-multi-z-z|upgrade": 2.5,
       "ocp-ovn-remote-libvirt-s390x|upgrade": 2.25,
-      "test-e2e-4-22-downstream|install": 2.5,
+      "test-e2e-4-22-downstream|install": 2.38,
       "test-e2e-4-22-upstream|install": 1.5
     }
   },
-  "fingerprint": "546f02d7a26711040bde1800866c36c9176a609dc8e849b514bb684321c16e1f",
+  "fingerprint": "cfe22a118b8958bda8de82f63c501138ef006cbec360265a36eade5056a9d8c1",
   "source": {
-    "sha": "12c8951ff1ca18b168f6099575595a7851e25761",
-    "short_sha": "12c8951ff1ca",
-    "subject": "Mirror full ART art-latest component sets for arch integration (#90437)",
-    "committed_at": "2026-12-14T17:32:28Z",
-    "source_url": "https://github.com/openshift/release/commit/12c8951ff1ca18b168f6099575595a7851e25761"
+    "sha": "f49281a43569621b5c118e8ae3347e4a973564e1",
+    "short_sha": "f49281a43569",
+    "subject": "lp-chaos: add ODF MDS resiliency periodic job on OCP 5.0 (#90290)",
+    "committed_at": "2026-12-15T21:26:11Z",
+    "source_url": "https://github.com/openshift/release/commit/f49281a43569621b5c118e8ae3347e4a973564e1"
   },
   "workflows": [
     {
@@ -78,8 +78,8 @@
       "profiles": [
         "libvirt-s390x-vpn"
       ],
-      "median_duration_hours": 2.75,
-      "sippy_matched": 79
+      "median_duration_hours": 2.88,
+      "sippy_matched": 81
     },
     {
       "workflow": "openshift-e2e-libvirt-vpn-fips",
@@ -87,7 +87,7 @@
       "profiles": [
         "libvirt-s390x-vpn"
       ],
-      "median_duration_hours": 3.0,
+      "median_duration_hours": 3.25,
       "sippy_matched": 19
     },
     {
@@ -106,7 +106,7 @@
       "profiles": [
         "libvirt-s390x-vpn-oz"
       ],
-      "median_duration_hours": 2.25,
+      "median_duration_hours": 2.12,
       "sippy_matched": 4
     },
     {
@@ -177,7 +177,7 @@
       "peak_demand": 9,
       "overcommit_hours": 0,
       "median_duration_hours": 3.0,
-      "sippy_coverage": 0.847457627118644,
+      "sippy_coverage": 0.864406779661017,
       "top_free_blocks": [
         {
           "day": "Sun",
@@ -1628,7 +1628,7 @@
       "low_frequency_job_count": 0,
       "peak_demand": 4,
       "overcommit_hours": 0,
-      "median_duration_hours": 2.25,
+      "median_duration_hours": 2.12,
       "sippy_coverage": 1.0,
       "top_free_blocks": [
         {
