@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17 08:43:59 UTC \u00b7 2026-12-17 14:13:59 IST",
+  "generated_at": "2026-12-18 08:38:30 UTC \u00b7 2026-12-18 14:08:30 IST",
   "duration_meta": {
     "enabled": true,
     "default_hours": 4.0,
@@ -24,13 +24,13 @@
     ],
     "errors": [],
     "matched": 124,
-    "success_samples": 32,
+    "success_samples": 25,
     "workflow_fallback": 14,
     "default_fallback": 4,
     "workflow_medians_hours": {
       "hypershift-mce-ibmz-conformance-hcpmulti-kubevirt|install": 4.5,
       "hypershift-mce-ibmz-conformance-s390xmgmt-kubevirt-extinfra|install": 5.0,
-      "kueue-operator-libvirt-s390x|install": 2.0,
+      "kueue-operator-libvirt-s390x|install": 1.88,
       "openshift-e2e-libvirt-heterogeneous-vpn|install": 3.25,
       "openshift-e2e-libvirt-upi|install": 3.38,
       "openshift-e2e-libvirt-vpn|install": 2.75,
@@ -58,16 +58,16 @@
       "ocp-ovn-remote-libvirt-multi-z-z|upgrade": 2.5,
       "ocp-ovn-remote-libvirt-s390x|upgrade": 2.25,
       "test-e2e-4-22-downstream|install": 2.38,
-      "test-e2e-4-22-upstream|install": 1.62
+      "test-e2e-4-22-upstream|install": 1.5
     }
   },
-  "fingerprint": "1d5e8b8149382cfc1360ffd61e6cc86f2a6312af9b77cf7caa1314f021f5c0ff",
+  "fingerprint": "2ab3c8f44ed231b1357011ce95367d983bdf28a2a62c4f1068ac9c4b9109803e",
   "source": {
-    "sha": "8f9ba0ae3f005622237f30f8d79424c3b40df6f9",
-    "short_sha": "8f9ba0ae3f00",
-    "subject": "Add OCP 4.21 ci-operator configs for medik8s operators (#90577)",
-    "committed_at": "2026-12-17T08:39:53Z",
-    "source_url": "https://github.com/openshift/release/commit/8f9ba0ae3f005622237f30f8d79424c3b40df6f9"
+    "sha": "50ddde20dce97e15d422db1663613e70ecbad715",
+    "short_sha": "50ddde20dce9",
+    "subject": "file-integrity-konflux-catalogsource: mirror the RHEL 10 selinuxd image (#90754)",
+    "committed_at": "2026-12-18T04:56:18Z",
+    "source_url": "https://github.com/openshift/release/commit/50ddde20dce97e15d422db1663613e70ecbad715"
   },
   "workflows": [
     {
@@ -104,7 +104,7 @@
       "profiles": [
         "libvirt-s390x-vpn-oz"
       ],
-      "median_duration_hours": 2.25,
+      "median_duration_hours": 2.12,
       "sippy_matched": 4
     },
     {
@@ -1626,7 +1626,7 @@
       "low_frequency_job_count": 0,
       "peak_demand": 4,
       "overcommit_hours": 0,
-      "median_duration_hours": 2.25,
+      "median_duration_hours": 2.12,
       "sippy_coverage": 1.0,
       "top_free_blocks": [
         {
