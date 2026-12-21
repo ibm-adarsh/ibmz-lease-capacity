@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20 08:37:17 UTC \u00b7 2026-12-20 14:07:17 IST",
+  "generated_at": "2026-12-21 09:25:50 UTC \u00b7 2026-12-21 14:55:50 IST",
   "duration_meta": {
     "enabled": true,
     "default_hours": 4.0,
@@ -24,22 +24,22 @@
     ],
     "errors": [],
     "matched": 122,
-    "success_samples": 31,
+    "success_samples": 28,
     "workflow_fallback": 14,
     "default_fallback": 7,
     "workflow_medians_hours": {
       "hypershift-mce-ibmz-conformance-s390xmgmt-kubevirt-extinfra|install": 5.0,
       "kueue-operator-libvirt-s390x|install": 2.0,
       "openshift-e2e-libvirt-heterogeneous-vpn|install": 3.25,
-      "openshift-e2e-libvirt-upi|install": 3.38,
+      "openshift-e2e-libvirt-upi|install": 3.25,
       "openshift-e2e-libvirt-vpn|install": 2.75,
       "openshift-e2e-libvirt-vpn|upgrade": 2.38,
       "openshift-e2e-libvirt-vpn-fips|install": 2.75
     },
     "as_medians_hours": {
       "e2e-agent-ibmz-sno|install": 1.25,
-      "e2e-external-ibmz-agent-libvirt-z-z|install": 3.12,
-      "e2e-external-ibmz-upi-libvirt-z-z|install": 3.38,
+      "e2e-external-ibmz-agent-libvirt-z-z|install": 3.25,
+      "e2e-external-ibmz-upi-libvirt-z-z|install": 3.25,
       "e2e-ibmz-s390x-mgmt-ovn-conformance-virt-extinfra-z-z|install": 5.0,
       "ocp-e2e-ovn-agent-remote-libvirt-multi-z-z|install": 3.25,
       "ocp-e2e-ovn-remote-libvirt-multi-z-z|install": 3.0,
@@ -47,10 +47,10 @@
       "ocp-e2e-ovn-remote-libvirt-multi-z-zx|install": 3.25,
       "ocp-e2e-ovn-remote-libvirt-s390x|install": 2.25,
       "ocp-e2e-serial-ovn-remote-libvirt-multi-z-z|install": 3.5,
-      "ocp-e2e-serial-ovn-techpreview-remote-libvirt-multi-z-z|install": 4.0,
+      "ocp-e2e-serial-ovn-techpreview-remote-libvirt-multi-z-z|install": 4.75,
       "ocp-fips-ovn-remote-libvirt-multi-z-z|install": 3.0,
       "ocp-fips-ovn-remote-libvirt-s390x|install": 2.0,
-      "ocp-fips-ovn-techpreview-multi-z-z|install": 3.25,
+      "ocp-fips-ovn-techpreview-multi-z-z|install": 3.0,
       "ocp-fips-ovn-techpreview-remote-libvirt-multi-z-z|install": 3.0,
       "ocp-image-ecosystem-ovn-remote-libvirt-multi-z-z|install": 1.5,
       "ocp-ovn-remote-libvirt-multi-z-z|upgrade": 2.5,
@@ -59,13 +59,13 @@
       "test-e2e-4-22-upstream|install": 1.5
     }
   },
-  "fingerprint": "4f9b948172f36cfdeddd220835ec42f586578a83f24c6a9b161280962279931e",
+  "fingerprint": "bd84543ee8630936186bf7519ea4d90172d6b3b0f90cdd13243a0aa9aed97095",
   "source": {
-    "sha": "40e0b43e1152581f6a5ec8522e1c679142411ba5",
-    "short_sha": "40e0b43e1152",
-    "subject": "RHWA-2439: Add 4.18 daily periodic e2e jobs for medik8s operators (#90699)",
-    "committed_at": "2026-12-20T08:31:35Z",
-    "source_url": "https://github.com/openshift/release/commit/40e0b43e1152581f6a5ec8522e1c679142411ba5"
+    "sha": "979073cd1fe5647a685b1c0156ca907b2f6a7ed6",
+    "short_sha": "979073cd1fe5",
+    "subject": "USHIFT-7642: cut MicroShift presubmit lanes over to scenarios-rpm (#89124)",
+    "committed_at": "2026-12-21T09:24:18Z",
+    "source_url": "https://github.com/openshift/release/commit/979073cd1fe5647a685b1c0156ca907b2f6a7ed6"
   },
   "workflows": [
     {
@@ -74,7 +74,7 @@
       "profiles": [
         "libvirt-s390x-vpn"
       ],
-      "median_duration_hours": 2.75,
+      "median_duration_hours": 3.0,
       "sippy_matched": 82
     },
     {
@@ -138,7 +138,7 @@
       "profiles": [
         "libvirt-s390x-vpn"
       ],
-      "median_duration_hours": 3.62,
+      "median_duration_hours": 3.5,
       "sippy_matched": 2
     },
     {
@@ -190,8 +190,8 @@
           "start_hour": 18,
           "end_dow": 1,
           "end_day": "Mon",
-          "end_hour": 8,
-          "hours": 14,
+          "end_hour": 7,
+          "hours": 13,
           "min_spare": 5
         },
         {
@@ -200,8 +200,8 @@
           "start_hour": 10,
           "end_dow": 2,
           "end_day": "Tue",
-          "end_hour": 8,
-          "hours": 22,
+          "end_hour": 7,
+          "hours": 21,
           "min_spare": 5
         },
         {
@@ -210,8 +210,8 @@
           "start_hour": 11,
           "end_dow": 3,
           "end_day": "Wed",
-          "end_hour": 8,
-          "hours": 21,
+          "end_hour": 7,
+          "hours": 20,
           "min_spare": 5
         },
         {
@@ -220,8 +220,8 @@
           "start_hour": 10,
           "end_dow": 4,
           "end_day": "Thu",
-          "end_hour": 8,
-          "hours": 22,
+          "end_hour": 7,
+          "hours": 21,
           "min_spare": 5
         },
         {
@@ -385,20 +385,20 @@
           "spare": 1
         },
         {
+          "day": "Sun",
+          "dow": 0,
+          "hour": 14,
+          "demand": 8,
+          "capacity": 10,
+          "spare": 2
+        },
+        {
           "day": "Tue",
           "dow": 2,
           "hour": 9,
           "demand": 8,
           "capacity": 10,
           "spare": 2
-        },
-        {
-          "day": "Sun",
-          "dow": 0,
-          "hour": 14,
-          "demand": 7,
-          "capacity": 10,
-          "spare": 3
         },
         {
           "day": "Sun",
@@ -451,7 +451,23 @@
         {
           "day": "Mon",
           "dow": 1,
+          "hour": 7,
+          "demand": 6,
+          "capacity": 10,
+          "spare": 4
+        },
+        {
+          "day": "Mon",
+          "dow": 1,
           "hour": 8,
+          "demand": 6,
+          "capacity": 10,
+          "spare": 4
+        },
+        {
+          "day": "Tue",
+          "dow": 2,
+          "hour": 7,
           "demand": 6,
           "capacity": 10,
           "spare": 4
@@ -467,23 +483,7 @@
         {
           "day": "Wed",
           "dow": 3,
-          "hour": 8,
-          "demand": 6,
-          "capacity": 10,
-          "spare": 4
-        },
-        {
-          "day": "Thu",
-          "dow": 4,
-          "hour": 8,
-          "demand": 6,
-          "capacity": 10,
-          "spare": 4
-        },
-        {
-          "day": "Sat",
-          "dow": 6,
-          "hour": 5,
+          "hour": 7,
           "demand": 6,
           "capacity": 10,
           "spare": 4
