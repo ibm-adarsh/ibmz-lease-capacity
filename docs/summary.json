@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21 09:25:50 UTC \u00b7 2026-12-21 14:55:50 IST",
+  "generated_at": "2026-12-22 09:23:08 UTC \u00b7 2026-12-22 14:53:08 IST",
   "duration_meta": {
     "enabled": true,
     "default_hours": 4.0,
@@ -23,14 +23,16 @@
       "5.2"
     ],
     "errors": [],
-    "matched": 122,
-    "success_samples": 28,
-    "workflow_fallback": 14,
-    "default_fallback": 7,
+    "matched": 126,
+    "success_samples": 26,
+    "workflow_fallback": 16,
+    "default_fallback": 3,
     "workflow_medians_hours": {
       "hypershift-mce-ibmz-conformance-s390xmgmt-kubevirt-extinfra|install": 5.0,
+      "hypershift-mce-ibmz-conformance-s390xmgmt-kubevirt-oz|install": 4.0,
+      "hypershift-mce-ibmz-conformance-s390xmgmt-phase2-oz|install": 4.25,
       "kueue-operator-libvirt-s390x|install": 2.0,
-      "openshift-e2e-libvirt-heterogeneous-vpn|install": 3.25,
+      "openshift-e2e-libvirt-heterogeneous-vpn|install": 3.0,
       "openshift-e2e-libvirt-upi|install": 3.25,
       "openshift-e2e-libvirt-vpn|install": 2.75,
       "openshift-e2e-libvirt-vpn|upgrade": 2.38,
@@ -40,7 +42,9 @@
       "e2e-agent-ibmz-sno|install": 1.25,
       "e2e-external-ibmz-agent-libvirt-z-z|install": 3.25,
       "e2e-external-ibmz-upi-libvirt-z-z|install": 3.25,
+      "e2e-ibmz-s390x-mgmt-ovn-conformance-hcpagent-z-z|install": 4.25,
       "e2e-ibmz-s390x-mgmt-ovn-conformance-virt-extinfra-z-z|install": 5.0,
+      "e2e-ibmz-s390x-mgmt-ovn-conformance-virt-z-z|install": 4.0,
       "ocp-e2e-ovn-agent-remote-libvirt-multi-z-z|install": 3.25,
       "ocp-e2e-ovn-remote-libvirt-multi-z-z|install": 3.0,
       "ocp-e2e-ovn-remote-libvirt-multi-z-za|install": 3.0,
@@ -50,7 +54,7 @@
       "ocp-e2e-serial-ovn-techpreview-remote-libvirt-multi-z-z|install": 4.75,
       "ocp-fips-ovn-remote-libvirt-multi-z-z|install": 3.0,
       "ocp-fips-ovn-remote-libvirt-s390x|install": 2.0,
-      "ocp-fips-ovn-techpreview-multi-z-z|install": 3.0,
+      "ocp-fips-ovn-techpreview-multi-z-z|install": 3.25,
       "ocp-fips-ovn-techpreview-remote-libvirt-multi-z-z|install": 3.0,
       "ocp-image-ecosystem-ovn-remote-libvirt-multi-z-z|install": 1.5,
       "ocp-ovn-remote-libvirt-multi-z-z|upgrade": 2.5,
@@ -59,13 +63,13 @@
       "test-e2e-4-22-upstream|install": 1.5
     }
   },
-  "fingerprint": "bd84543ee8630936186bf7519ea4d90172d6b3b0f90cdd13243a0aa9aed97095",
+  "fingerprint": "906d531e6cc3d18c534b6704e1d9ecb8777b85009437336f680c76f82cae5ffa",
   "source": {
-    "sha": "979073cd1fe5647a685b1c0156ca907b2f6a7ed6",
-    "short_sha": "979073cd1fe5",
-    "subject": "USHIFT-7642: cut MicroShift presubmit lanes over to scenarios-rpm (#89124)",
-    "committed_at": "2026-12-21T09:24:18Z",
-    "source_url": "https://github.com/openshift/release/commit/979073cd1fe5647a685b1c0156ca907b2f6a7ed6"
+    "sha": "b00a0806e259f8f2d97359f01478fa55b7968908",
+    "short_sha": "b00a0806e259",
+    "subject": "ocs-operator: add ci config for release-5.1 branch & update main config to 5.1 (#90716)",
+    "committed_at": "2026-12-22T09:07:51Z",
+    "source_url": "https://github.com/openshift/release/commit/b00a0806e259f8f2d97359f01478fa55b7968908"
   },
   "workflows": [
     {
@@ -93,12 +97,12 @@
         "libvirt-s390x-vpn-amd64",
         "libvirt-s390x-vpn-arm64"
       ],
-      "median_duration_hours": 3.5,
+      "median_duration_hours": 3.25,
       "sippy_matched": 13
     },
     {
       "workflow": "kueue-operator-libvirt-s390x",
-      "jobs": 4,
+      "jobs": 6,
       "profiles": [
         "libvirt-s390x-vpn-oz"
       ],
@@ -112,7 +116,7 @@
         "libvirt-s390x-vpn-hcp"
       ],
       "median_duration_hours": 4.25,
-      "sippy_matched": 0
+      "sippy_matched": 3
     },
     {
       "workflow": "hypershift-mce-ibmz-conformance-hcpmulti-kubevirt",
@@ -147,8 +151,8 @@
       "profiles": [
         "libvirt-s390x-vpn-hcp"
       ],
-      "median_duration_hours": 4.25,
-      "sippy_matched": 0
+      "median_duration_hours": 4.5,
+      "sippy_matched": 1
     },
     {
       "workflow": "quay-tests-libvirt-s390x",
@@ -1085,8 +1089,8 @@
       "low_frequency_job_count": 0,
       "peak_demand": 2,
       "overcommit_hours": 0,
-      "median_duration_hours": 4.25,
-      "sippy_coverage": 0.3333333333333333,
+      "median_duration_hours": 4.38,
+      "sippy_coverage": 1.0,
       "top_free_blocks": [
         {
           "day": "Sun",
@@ -1628,13 +1632,13 @@
         "libvirt-s390x-oz-2-3"
       ],
       "capacity": 9,
-      "job_count": 4,
-      "weekly_job_count": 4,
+      "job_count": 6,
+      "weekly_job_count": 6,
       "low_frequency_job_count": 0,
-      "peak_demand": 4,
+      "peak_demand": 2,
       "overcommit_hours": 0,
       "median_duration_hours": 2.25,
-      "sippy_coverage": 1.0,
+      "sippy_coverage": 0.6666666666666666,
       "top_free_blocks": [
         {
           "day": "Sun",
@@ -1644,82 +1648,10 @@
           "end_day": "Sun",
           "end_hour": 0,
           "hours": 168,
-          "min_spare": 5
+          "min_spare": 7
         }
       ],
       "top_free_slots": [
-        {
-          "day": "Sun",
-          "dow": 0,
-          "hour": 3,
-          "demand": 0,
-          "capacity": 9,
-          "spare": 9
-        },
-        {
-          "day": "Sun",
-          "dow": 0,
-          "hour": 4,
-          "demand": 0,
-          "capacity": 9,
-          "spare": 9
-        },
-        {
-          "day": "Sun",
-          "dow": 0,
-          "hour": 5,
-          "demand": 0,
-          "capacity": 9,
-          "spare": 9
-        },
-        {
-          "day": "Sun",
-          "dow": 0,
-          "hour": 6,
-          "demand": 0,
-          "capacity": 9,
-          "spare": 9
-        },
-        {
-          "day": "Sun",
-          "dow": 0,
-          "hour": 7,
-          "demand": 0,
-          "capacity": 9,
-          "spare": 9
-        },
-        {
-          "day": "Sun",
-          "dow": 0,
-          "hour": 8,
-          "demand": 0,
-          "capacity": 9,
-          "spare": 9
-        },
-        {
-          "day": "Sun",
-          "dow": 0,
-          "hour": 9,
-          "demand": 0,
-          "capacity": 9,
-          "spare": 9
-        },
-        {
-          "day": "Sun",
-          "dow": 0,
-          "hour": 10,
-          "demand": 0,
-          "capacity": 9,
-          "spare": 9
-        },
-        {
-          "day": "Sun",
-          "dow": 0,
-          "hour": 11,
-          "demand": 0,
-          "capacity": 9,
-          "spare": 9
-        },
         {
           "day": "Sun",
           "dow": 0,
@@ -1767,121 +1699,81 @@
           "demand": 0,
           "capacity": 9,
           "spare": 9
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
+          "hour": 18,
+          "demand": 0,
+          "capacity": 9,
+          "spare": 9
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
+          "hour": 19,
+          "demand": 0,
+          "capacity": 9,
+          "spare": 9
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
+          "hour": 20,
+          "demand": 0,
+          "capacity": 9,
+          "spare": 9
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
+          "hour": 21,
+          "demand": 0,
+          "capacity": 9,
+          "spare": 9
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
+          "hour": 22,
+          "demand": 0,
+          "capacity": 9,
+          "spare": 9
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
+          "hour": 23,
+          "demand": 0,
+          "capacity": 9,
+          "spare": 9
+        },
+        {
+          "day": "Mon",
+          "dow": 1,
+          "hour": 0,
+          "demand": 0,
+          "capacity": 9,
+          "spare": 9
+        },
+        {
+          "day": "Mon",
+          "dow": 1,
+          "hour": 1,
+          "demand": 0,
+          "capacity": 9,
+          "spare": 9
+        },
+        {
+          "day": "Mon",
+          "dow": 1,
+          "hour": 2,
+          "demand": 0,
+          "capacity": 9,
+          "spare": 9
         }
       ],
       "top_busy_slots": [
-        {
-          "day": "Sun",
-          "dow": 0,
-          "hour": 0,
-          "demand": 4,
-          "capacity": 9,
-          "spare": 5
-        },
-        {
-          "day": "Sun",
-          "dow": 0,
-          "hour": 1,
-          "demand": 4,
-          "capacity": 9,
-          "spare": 5
-        },
-        {
-          "day": "Mon",
-          "dow": 1,
-          "hour": 0,
-          "demand": 4,
-          "capacity": 9,
-          "spare": 5
-        },
-        {
-          "day": "Mon",
-          "dow": 1,
-          "hour": 1,
-          "demand": 4,
-          "capacity": 9,
-          "spare": 5
-        },
-        {
-          "day": "Tue",
-          "dow": 2,
-          "hour": 0,
-          "demand": 4,
-          "capacity": 9,
-          "spare": 5
-        },
-        {
-          "day": "Tue",
-          "dow": 2,
-          "hour": 1,
-          "demand": 4,
-          "capacity": 9,
-          "spare": 5
-        },
-        {
-          "day": "Wed",
-          "dow": 3,
-          "hour": 0,
-          "demand": 4,
-          "capacity": 9,
-          "spare": 5
-        },
-        {
-          "day": "Wed",
-          "dow": 3,
-          "hour": 1,
-          "demand": 4,
-          "capacity": 9,
-          "spare": 5
-        },
-        {
-          "day": "Thu",
-          "dow": 4,
-          "hour": 0,
-          "demand": 4,
-          "capacity": 9,
-          "spare": 5
-        },
-        {
-          "day": "Thu",
-          "dow": 4,
-          "hour": 1,
-          "demand": 4,
-          "capacity": 9,
-          "spare": 5
-        },
-        {
-          "day": "Fri",
-          "dow": 5,
-          "hour": 0,
-          "demand": 4,
-          "capacity": 9,
-          "spare": 5
-        },
-        {
-          "day": "Fri",
-          "dow": 5,
-          "hour": 1,
-          "demand": 4,
-          "capacity": 9,
-          "spare": 5
-        },
-        {
-          "day": "Sat",
-          "dow": 6,
-          "hour": 0,
-          "demand": 4,
-          "capacity": 9,
-          "spare": 5
-        },
-        {
-          "day": "Sat",
-          "dow": 6,
-          "hour": 1,
-          "demand": 4,
-          "capacity": 9,
-          "spare": 5
-        },
         {
           "day": "Sun",
           "dow": 0,
@@ -1889,6 +1781,118 @@
           "demand": 2,
           "capacity": 9,
           "spare": 7
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
+          "hour": 6,
+          "demand": 2,
+          "capacity": 9,
+          "spare": 7
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
+          "hour": 10,
+          "demand": 2,
+          "capacity": 9,
+          "spare": 7
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
+          "hour": 0,
+          "demand": 1,
+          "capacity": 9,
+          "spare": 8
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
+          "hour": 1,
+          "demand": 1,
+          "capacity": 9,
+          "spare": 8
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
+          "hour": 3,
+          "demand": 1,
+          "capacity": 9,
+          "spare": 8
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
+          "hour": 4,
+          "demand": 1,
+          "capacity": 9,
+          "spare": 8
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
+          "hour": 5,
+          "demand": 1,
+          "capacity": 9,
+          "spare": 8
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
+          "hour": 7,
+          "demand": 1,
+          "capacity": 9,
+          "spare": 8
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
+          "hour": 8,
+          "demand": 1,
+          "capacity": 9,
+          "spare": 8
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
+          "hour": 9,
+          "demand": 1,
+          "capacity": 9,
+          "spare": 8
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
+          "hour": 11,
+          "demand": 1,
+          "capacity": 9,
+          "spare": 8
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
+          "hour": 12,
+          "demand": 0,
+          "capacity": 9,
+          "spare": 9
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
+          "hour": 13,
+          "demand": 0,
+          "capacity": 9,
+          "spare": 9
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
+          "hour": 14,
+          "demand": 0,
+          "capacity": 9,
+          "spare": 9
         }
       ]
     },
