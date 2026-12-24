@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23 08:59:20 UTC \u00b7 2026-12-23 14:29:20 IST",
+  "generated_at": "2026-12-24 09:09:46 UTC \u00b7 2026-12-24 14:39:46 IST",
   "duration_meta": {
     "enabled": true,
     "default_hours": 4.0,
@@ -24,7 +24,7 @@
     ],
     "errors": [],
     "matched": 126,
-    "success_samples": 30,
+    "success_samples": 28,
     "workflow_fallback": 16,
     "default_fallback": 3,
     "workflow_medians_hours": {
@@ -36,7 +36,7 @@
       "openshift-e2e-libvirt-upi|install": 3.25,
       "openshift-e2e-libvirt-vpn|install": 2.75,
       "openshift-e2e-libvirt-vpn|upgrade": 2.25,
-      "openshift-e2e-libvirt-vpn-fips|install": 3.0
+      "openshift-e2e-libvirt-vpn-fips|install": 2.75
     },
     "as_medians_hours": {
       "e2e-agent-ibmz-sno|install": 1.25,
@@ -50,10 +50,10 @@
       "ocp-e2e-ovn-remote-libvirt-multi-z-za|install": 3.0,
       "ocp-e2e-ovn-remote-libvirt-multi-z-zx|install": 3.25,
       "ocp-e2e-ovn-remote-libvirt-s390x|install": 2.25,
-      "ocp-e2e-serial-ovn-remote-libvirt-multi-z-z|install": 3.62,
+      "ocp-e2e-serial-ovn-remote-libvirt-multi-z-z|install": 3.38,
       "ocp-e2e-serial-ovn-techpreview-remote-libvirt-multi-z-z|install": 4.75,
       "ocp-fips-ovn-remote-libvirt-multi-z-z|install": 3.0,
-      "ocp-fips-ovn-remote-libvirt-s390x|install": 2.0,
+      "ocp-fips-ovn-remote-libvirt-s390x|install": 1.75,
       "ocp-fips-ovn-techpreview-multi-z-z|install": 3.25,
       "ocp-fips-ovn-techpreview-remote-libvirt-multi-z-z|install": 3.0,
       "ocp-image-ecosystem-ovn-remote-libvirt-multi-z-z|install": 1.5,
@@ -63,13 +63,13 @@
       "test-e2e-4-22-upstream|install": 1.5
     }
   },
-  "fingerprint": "095b7f050d2dacf7bc63003b23be2ee418eb71675027a683dce352f2d45d3499",
+  "fingerprint": "45cea72abe10a2a706789b24ad0ce5f36f83bb7dfcc48784e8c574f2ad20a39b",
   "source": {
-    "sha": "1f97b18d672d79d2c3d561e817f421964d3cfbc7",
-    "short_sha": "1f97b18d672d",
-    "subject": "NO-JIRA:Fix DNS search domain on heterogeneous libvirt workers and add HyperShift dump step (#90321)",
-    "committed_at": "2026-12-23T05:49:51Z",
-    "source_url": "https://github.com/openshift/release/commit/1f97b18d672d79d2c3d561e817f421964d3cfbc7"
+    "sha": "f56b333f4891a4bd7f0d6e2403e39cb4a587fa50",
+    "short_sha": "f56b333f4891",
+    "subject": "nrop: add optional post-upgrade e2e and set prod tier0 explicitly (#90982)",
+    "committed_at": "2026-12-24T08:45:58Z",
+    "source_url": "https://github.com/openshift/release/commit/f56b333f4891a4bd7f0d6e2403e39cb4a587fa50"
   },
   "workflows": [
     {
@@ -87,7 +87,7 @@
       "profiles": [
         "libvirt-s390x-vpn"
       ],
-      "median_duration_hours": 3.25,
+      "median_duration_hours": 3.0,
       "sippy_matched": 19
     },
     {
