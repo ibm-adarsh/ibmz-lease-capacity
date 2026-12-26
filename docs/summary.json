@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 09:21:22 UTC \u00b7 2026-12-25 14:51:22 IST",
+  "generated_at": "2026-12-26 08:55:16 UTC \u00b7 2026-12-26 14:25:16 IST",
   "duration_meta": {
     "enabled": true,
     "default_hours": 4.0,
@@ -24,7 +24,7 @@
     ],
     "errors": [],
     "matched": 126,
-    "success_samples": 31,
+    "success_samples": 35,
     "workflow_fallback": 16,
     "default_fallback": 3,
     "workflow_medians_hours": {
@@ -52,7 +52,7 @@
       "ocp-e2e-ovn-remote-libvirt-s390x|install": 2.25,
       "ocp-e2e-serial-ovn-remote-libvirt-multi-z-z|install": 3.38,
       "ocp-e2e-serial-ovn-techpreview-remote-libvirt-multi-z-z|install": 4.75,
-      "ocp-fips-ovn-remote-libvirt-multi-z-z|install": 2.88,
+      "ocp-fips-ovn-remote-libvirt-multi-z-z|install": 2.75,
       "ocp-fips-ovn-remote-libvirt-s390x|install": 2.0,
       "ocp-fips-ovn-techpreview-multi-z-z|install": 3.25,
       "ocp-fips-ovn-techpreview-remote-libvirt-multi-z-z|install": 3.0,
@@ -63,13 +63,13 @@
       "test-e2e-4-22-upstream|install": 1.5
     }
   },
-  "fingerprint": "f89456a3dae534f7863a11d9780c266039354c48f844d81d927adf9a3744b2a6",
+  "fingerprint": "303c10f5d7751ae1a137844985c8c18d83603e7a8392e52a035b59e1bdb483af",
   "source": {
-    "sha": "4188b1c90e39b4e918170bc4bc25d731892bfe96",
-    "short_sha": "4188b1c90e39",
-    "subject": "Move cnv-dev to use 5.x latest releases (#91033)",
-    "committed_at": "2026-12-24T21:10:57Z",
-    "source_url": "https://github.com/openshift/release/commit/4188b1c90e39b4e918170bc4bc25d731892bfe96"
+    "sha": "41f16ab2809b39ccdb39e578fcc99edc1bf08e9b",
+    "short_sha": "41f16ab2809b",
+    "subject": "Ignore controller-owned ClusterRole rules and ServiceAccount secrets in Argo to clear false OutOfSync alerts. (#91056)",
+    "committed_at": "2026-12-25T18:18:26Z",
+    "source_url": "https://github.com/openshift/release/commit/41f16ab2809b39ccdb39e578fcc99edc1bf08e9b"
   },
   "workflows": [
     {
