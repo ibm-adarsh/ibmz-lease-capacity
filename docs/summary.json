@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 08:55:16 UTC \u00b7 2026-12-26 14:25:16 IST",
+  "generated_at": "2026-12-27 09:14:53 UTC \u00b7 2026-12-27 14:44:53 IST",
   "duration_meta": {
     "enabled": true,
     "default_hours": 4.0,
@@ -24,7 +24,7 @@
     ],
     "errors": [],
     "matched": 126,
-    "success_samples": 35,
+    "success_samples": 46,
     "workflow_fallback": 16,
     "default_fallback": 3,
     "workflow_medians_hours": {
@@ -51,19 +51,19 @@
       "ocp-e2e-ovn-remote-libvirt-multi-z-zx|install": 3.25,
       "ocp-e2e-ovn-remote-libvirt-s390x|install": 2.25,
       "ocp-e2e-serial-ovn-remote-libvirt-multi-z-z|install": 3.38,
-      "ocp-e2e-serial-ovn-techpreview-remote-libvirt-multi-z-z|install": 4.75,
-      "ocp-fips-ovn-remote-libvirt-multi-z-z|install": 2.75,
+      "ocp-e2e-serial-ovn-techpreview-remote-libvirt-multi-z-z|install": 4.25,
+      "ocp-fips-ovn-remote-libvirt-multi-z-z|install": 2.88,
       "ocp-fips-ovn-remote-libvirt-s390x|install": 2.0,
       "ocp-fips-ovn-techpreview-multi-z-z|install": 3.25,
-      "ocp-fips-ovn-techpreview-remote-libvirt-multi-z-z|install": 3.0,
+      "ocp-fips-ovn-techpreview-remote-libvirt-multi-z-z|install": 3.25,
       "ocp-image-ecosystem-ovn-remote-libvirt-multi-z-z|install": 1.5,
       "ocp-ovn-remote-libvirt-multi-z-z|upgrade": 2.5,
       "ocp-ovn-remote-libvirt-s390x|upgrade": 2.0,
-      "test-e2e-4-22-downstream|install": 2.5,
+      "test-e2e-4-22-downstream|install": 2.62,
       "test-e2e-4-22-upstream|install": 1.5
     }
   },
-  "fingerprint": "303c10f5d7751ae1a137844985c8c18d83603e7a8392e52a035b59e1bdb483af",
+  "fingerprint": "b7a7cda409100ca5836981da692c329d6e7f05c619da9e93fd40edef9ddb612e",
   "source": {
     "sha": "41f16ab2809b39ccdb39e578fcc99edc1bf08e9b",
     "short_sha": "41f16ab2809b",
@@ -78,7 +78,7 @@
       "profiles": [
         "libvirt-s390x-vpn"
       ],
-      "median_duration_hours": 2.88,
+      "median_duration_hours": 2.75,
       "sippy_matched": 82
     },
     {
@@ -389,20 +389,20 @@
           "spare": 1
         },
         {
-          "day": "Sun",
-          "dow": 0,
-          "hour": 14,
-          "demand": 8,
-          "capacity": 10,
-          "spare": 2
-        },
-        {
           "day": "Tue",
           "dow": 2,
           "hour": 9,
           "demand": 8,
           "capacity": 10,
           "spare": 2
+        },
+        {
+          "day": "Sun",
+          "dow": 0,
+          "hour": 14,
+          "demand": 7,
+          "capacity": 10,
+          "spare": 3
         },
         {
           "day": "Sun",
