@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 09:53:40 UTC \u00b7 2026-12-29 15:23:40 IST",
+  "generated_at": "2026-12-30 09:43:14 UTC \u00b7 2026-12-30 15:13:14 IST",
   "duration_meta": {
     "enabled": true,
     "default_hours": 4.0,
@@ -24,7 +24,7 @@
     ],
     "errors": [],
     "matched": 126,
-    "success_samples": 65,
+    "success_samples": 71,
     "workflow_fallback": 16,
     "default_fallback": 3,
     "workflow_medians_hours": {
@@ -36,7 +36,7 @@
       "openshift-e2e-libvirt-upi|install": 3.12,
       "openshift-e2e-libvirt-vpn|install": 2.75,
       "openshift-e2e-libvirt-vpn|upgrade": 2.25,
-      "openshift-e2e-libvirt-vpn-fips|install": 3.0
+      "openshift-e2e-libvirt-vpn-fips|install": 2.75
     },
     "as_medians_hours": {
       "e2e-agent-ibmz-sno|install": 1.25,
@@ -52,9 +52,9 @@
       "ocp-e2e-ovn-remote-libvirt-s390x|install": 2.25,
       "ocp-e2e-serial-ovn-remote-libvirt-multi-z-z|install": 3.5,
       "ocp-e2e-serial-ovn-techpreview-remote-libvirt-multi-z-z|install": 4.0,
-      "ocp-fips-ovn-remote-libvirt-multi-z-z|install": 3.0,
+      "ocp-fips-ovn-remote-libvirt-multi-z-z|install": 2.88,
       "ocp-fips-ovn-remote-libvirt-s390x|install": 2.0,
-      "ocp-fips-ovn-techpreview-multi-z-z|install": 3.25,
+      "ocp-fips-ovn-techpreview-multi-z-z|install": 4.0,
       "ocp-fips-ovn-techpreview-remote-libvirt-multi-z-z|install": 3.25,
       "ocp-image-ecosystem-ovn-remote-libvirt-multi-z-z|install": 1.5,
       "ocp-ovn-remote-libvirt-multi-z-z|upgrade": 2.25,
@@ -63,13 +63,13 @@
       "test-e2e-4-22-upstream|install": 1.5
     }
   },
-  "fingerprint": "c90fb904b2f8f1bd03b737c651dd5d842c57fcd829295a279c3e830f0055c830",
+  "fingerprint": "934dfb47fb2c1b404657ee69adb0830b60b6f66121d0ab20291b33349fd2e0dc",
   "source": {
-    "sha": "cf94ad973c85e223af19275f82c5ff1a6c4a8c54",
-    "short_sha": "cf94ad973c85",
-    "subject": "OCPEDGE-3363: Link CI Doctor Spyglass panes to the original HTML reports (#91057)",
-    "committed_at": "2026-12-29T09:38:29Z",
-    "source_url": "https://github.com/openshift/release/commit/cf94ad973c85e223af19275f82c5ff1a6c4a8c54"
+    "sha": "101060e847d4b405ede2c3f5a69b52819fbe0781",
+    "short_sha": "101060e847d4",
+    "subject": "USHIFT-7743: Increase resources for MicroShift unit tests (#91085)",
+    "committed_at": "2026-12-29T18:46:36Z",
+    "source_url": "https://github.com/openshift/release/commit/101060e847d4b405ede2c3f5a69b52819fbe0781"
   },
   "workflows": [
     {
@@ -87,7 +87,7 @@
       "profiles": [
         "libvirt-s390x-vpn"
       ],
-      "median_duration_hours": 3.25,
+      "median_duration_hours": 3.0,
       "sippy_matched": 19
     },
     {
@@ -194,8 +194,8 @@
           "start_hour": 18,
           "end_dow": 1,
           "end_day": "Mon",
-          "end_hour": 7,
-          "hours": 13,
+          "end_hour": 8,
+          "hours": 14,
           "min_spare": 5
         },
         {
@@ -204,8 +204,8 @@
           "start_hour": 10,
           "end_dow": 2,
           "end_day": "Tue",
-          "end_hour": 7,
-          "hours": 21,
+          "end_hour": 8,
+          "hours": 22,
           "min_spare": 5
         },
         {
@@ -214,8 +214,8 @@
           "start_hour": 11,
           "end_dow": 3,
           "end_day": "Wed",
-          "end_hour": 7,
-          "hours": 20,
+          "end_hour": 8,
+          "hours": 21,
           "min_spare": 5
         },
         {
@@ -224,8 +224,8 @@
           "start_hour": 10,
           "end_dow": 4,
           "end_day": "Thu",
-          "end_hour": 7,
-          "hours": 21,
+          "end_hour": 8,
+          "hours": 22,
           "min_spare": 5
         },
         {
@@ -455,23 +455,7 @@
         {
           "day": "Mon",
           "dow": 1,
-          "hour": 7,
-          "demand": 6,
-          "capacity": 10,
-          "spare": 4
-        },
-        {
-          "day": "Mon",
-          "dow": 1,
           "hour": 8,
-          "demand": 6,
-          "capacity": 10,
-          "spare": 4
-        },
-        {
-          "day": "Tue",
-          "dow": 2,
-          "hour": 7,
           "demand": 6,
           "capacity": 10,
           "spare": 4
@@ -487,7 +471,23 @@
         {
           "day": "Wed",
           "dow": 3,
-          "hour": 7,
+          "hour": 8,
+          "demand": 6,
+          "capacity": 10,
+          "spare": 4
+        },
+        {
+          "day": "Thu",
+          "dow": 4,
+          "hour": 8,
+          "demand": 6,
+          "capacity": 10,
+          "spare": 4
+        },
+        {
+          "day": "Sat",
+          "dow": 6,
+          "hour": 5,
           "demand": 6,
           "capacity": 10,
           "spare": 4
